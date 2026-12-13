@@ -1,0 +1,1494 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Programa de educación continua · Actualización profesional en el cuidado de las personas adultas mayores</title>
+    <meta
+      name="description"
+      content="Actualización profesional gratuita y asincrónica en el cuidado y la atención de las personas adultas mayores, dirigida a profesionales de hogares de larga estancia y centros diurnos."
+    />
+    <meta
+      property="og:title"
+      content="Programa de educación continua · Actualización profesional en el cuidado de las personas adultas mayores"
+    />
+    <meta
+      property="og:description"
+      content="Actualización profesional gratuita y asincrónica en el cuidado y la atención de las personas adultas mayores, dirigida a profesionales de hogares de larga estancia y centros diurnos."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --obsidian: #0E1726;
+        --obsidian-soft: #162236;
+        --gold: #D4AF37;
+        --gold-hover: #C29B27;
+        --gold-light: #E6C767;
+        --emerald: #1E4D3B;
+        --ink: #18181B;
+        --ink-muted: #3F3F46;
+        --white: #FFFFFF;
+        --ivory: #FAF9F6;
+        --stone: #F3F1ED;
+        --stone-border: #E5E0D8;
+        --radius-card: 16px;
+        --radius-btn: 10px;
+        --radius-faq: 12px;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        font-size: 16px;
+        scroll-behavior: smooth;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        *,
+        *::before,
+        *::after {
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: 0.01ms !important;
+          scroll-behavior: auto !important;
+        }
+      }
+
+      body {
+        margin: 0;
+        font-family: 'Aptos', 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+        font-size: 1rem;
+        line-height: 1.65;
+        color: var(--ink);
+        background-color: var(--white);
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+      }
+
+      img {
+        max-width: 100%;
+        height: auto;
+      }
+
+      a {
+        color: inherit;
+      }
+
+      a:focus-visible,
+      button:focus-visible,
+      summary:focus-visible {
+        outline: 3px solid var(--gold);
+        outline-offset: 3px;
+      }
+
+      .skip-link {
+        position: absolute;
+        left: -9999px;
+        top: 0;
+        background: var(--obsidian);
+        color: var(--white);
+        padding: 12px 20px;
+        font-weight: 700;
+        z-index: 100;
+        text-decoration: none;
+      }
+
+      .skip-link:focus {
+        left: 16px;
+        top: 16px;
+        border-radius: 8px;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 1120px;
+        margin-left: auto;
+        margin-right: auto;
+        padding-left: 20px;
+        padding-right: 20px;
+      }
+
+      @media (min-width: 768px) {
+        .container {
+          padding-left: 32px;
+          padding-right: 32px;
+        }
+      }
+
+      /* Top Brand Bar on Warm Ivory */
+      .brand-strip {
+        background-color: var(--ivory);
+        border-bottom: 1px solid var(--stone-border);
+        padding: 16px 0;
+      }
+
+      .brand-strip-inner {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px 32px;
+      }
+
+      .brand-lockup {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        text-decoration: none;
+        min-width: 0;
+      }
+
+      .brand-logo {
+        width: 100%;
+        max-width: 210px;
+        height: auto;
+        object-fit: contain;
+        display: block;
+        background: transparent;
+        border: none;
+        box-shadow: none;
+        padding: 0;
+        mix-blend-mode: multiply;
+      }
+
+      .brand-logo-header {
+        width: 96px;
+        max-width: 210px;
+        flex-shrink: 0;
+      }
+
+      @media (min-width: 640px) {
+        .brand-logo-header {
+          width: 112px;
+        }
+      }
+
+      .brand-text {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+      }
+
+      .brand-name {
+        font-size: 1.0625rem;
+        font-weight: 800;
+        letter-spacing: -0.015em;
+        color: var(--obsidian);
+        line-height: 1.25;
+      }
+
+      .brand-subtitle {
+        font-size: 0.875rem;
+        font-weight: 400;
+        color: var(--ink-muted);
+        line-height: 1.35;
+        max-width: 44ch;
+      }
+
+      .top-nav {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 16px 24px;
+      }
+
+      .top-nav a {
+        font-size: 0.9375rem;
+        font-weight: 600;
+        color: var(--obsidian);
+        text-decoration: none;
+        white-space: nowrap;
+        padding: 6px 0;
+        border-bottom: 2px solid transparent;
+        transition: border-color 180ms cubic-bezier(0.16, 1, 0.3, 1), color 180ms cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      .top-nav a:hover {
+        color: var(--emerald);
+        border-bottom-color: var(--gold);
+      }
+
+      /* Sections */
+      .section {
+        padding: 64px 0;
+      }
+
+      @media (min-width: 900px) {
+        .section {
+          padding: 80px 0;
+        }
+      }
+
+      .section-white {
+        background-color: var(--white);
+      }
+
+      .section-ivory {
+        background-color: var(--ivory);
+      }
+
+      .section-dark {
+        background-color: var(--obsidian);
+        color: var(--white);
+      }
+
+      /* Section 1: Hero */
+      .hero {
+        background-color: var(--obsidian);
+        color: var(--white);
+        padding: 64px 0;
+        border-bottom: 3px solid var(--gold);
+      }
+
+      @media (min-width: 900px) {
+        .hero {
+          padding: 88px 0 80px;
+        }
+      }
+
+      .hero-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 36px;
+        align-items: center;
+      }
+
+      @media (min-width: 900px) {
+        .hero-grid {
+          grid-template-columns: 1.12fr 0.88fr;
+          gap: 48px;
+        }
+      }
+
+      .hero-inner {
+        min-width: 0;
+      }
+
+      .hero-media {
+        margin: 0;
+        border-radius: var(--radius-card);
+        overflow: hidden;
+        border: 1px solid rgba(212, 175, 55, 0.35);
+        background: linear-gradient(135deg, var(--obsidian-soft) 0%, var(--obsidian) 100%);
+        box-shadow: 0 20px 44px rgba(0, 0, 0, 0.28);
+      }
+
+      .hero-image {
+        width: 100%;
+        aspect-ratio: 4 / 3;
+        object-fit: cover;
+        object-position: center;
+        display: block;
+      }
+
+      .eyebrow-dark {
+        margin: 0 0 18px;
+        font-size: 0.9375rem;
+        font-weight: 600;
+        letter-spacing: 0.01em;
+        color: var(--gold-light);
+      }
+
+      .eyebrow-light {
+        margin: 0 0 12px;
+        font-size: 0.9375rem;
+        font-weight: 700;
+        letter-spacing: 0.01em;
+        color: var(--emerald);
+      }
+
+      h1 {
+        margin: 0 0 20px;
+        font-size: clamp(1.875rem, 3.3vw, 2.85rem);
+        font-weight: 800;
+        line-height: 1.15;
+        letter-spacing: -0.025em;
+        color: var(--white);
+        text-wrap: balance;
+      }
+
+      .hero-promise-sub {
+        margin: 0 0 16px;
+        font-size: clamp(1.125rem, 2vw, 1.3125rem);
+        font-weight: 600;
+        line-height: 1.45;
+        color: var(--gold-light);
+        max-width: 60ch;
+      }
+
+      .hero-audience {
+        margin: 0 0 32px;
+        font-size: 1.0625rem;
+        line-height: 1.65;
+        color: #E5E7EB;
+        max-width: 64ch;
+      }
+
+      .hero-meta-line {
+        margin: 24px 0 0;
+        font-size: 0.9375rem;
+        color: #D1D5DB;
+      }
+
+      /* Headings */
+      h2 {
+        margin: 0 0 20px;
+        font-size: clamp(1.625rem, 2.8vw, 2.25rem);
+        font-weight: 800;
+        line-height: 1.22;
+        letter-spacing: -0.02em;
+        color: var(--obsidian);
+        text-wrap: balance;
+        max-width: 34ch;
+      }
+
+      .section-dark h2 {
+        color: var(--white);
+      }
+
+      h3 {
+        margin: 0 0 12px;
+        font-size: 1.25rem;
+        font-weight: 700;
+        line-height: 1.3;
+        letter-spacing: -0.01em;
+        color: var(--obsidian);
+      }
+
+      .prose {
+        max-width: 68ch;
+        margin: 0 0 18px;
+        font-size: 1.0625rem;
+        line-height: 1.7;
+        color: var(--ink);
+      }
+
+      .prose:last-of-type {
+        margin-bottom: 0;
+      }
+
+      .section-dark .prose {
+        color: #E5E7EB;
+      }
+
+      /* Primary CTA Button */
+      .btn-primary {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background-color: var(--gold);
+        color: var(--obsidian);
+        font-weight: 700;
+        font-size: 1rem;
+        line-height: 1.25;
+        padding: 14px 28px;
+        min-height: 48px;
+        border-radius: var(--radius-btn);
+        border: 1px solid var(--gold);
+        text-decoration: none;
+        cursor: pointer;
+        transition: background-color 180ms cubic-bezier(0.16, 1, 0.3, 1), transform 180ms cubic-bezier(0.16, 1, 0.3, 1), border-color 180ms cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      .btn-primary:hover {
+        background-color: var(--gold-hover);
+        border-color: var(--gold-hover);
+        transform: translateY(-1px);
+      }
+
+      .btn-primary:focus-visible {
+        outline: 3px solid var(--white);
+        outline-offset: 3px;
+      }
+
+      .section-ivory .btn-primary:focus-visible,
+      .section-white .btn-primary:focus-visible {
+        outline: 3px solid var(--obsidian);
+        outline-offset: 3px;
+      }
+
+      .btn-card {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        background-color: var(--gold);
+        color: var(--obsidian);
+        font-weight: 700;
+        font-size: 1rem;
+        line-height: 1.25;
+        padding: 14px 24px;
+        min-height: 48px;
+        border-radius: var(--radius-btn);
+        border: 1px solid var(--gold);
+        text-decoration: none;
+        margin-top: auto;
+        transition: background-color 180ms cubic-bezier(0.16, 1, 0.3, 1), transform 180ms cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      .btn-card:hover {
+        background-color: var(--gold-hover);
+        transform: translateY(-1px);
+      }
+
+      .btn-card:focus-visible {
+        outline: 3px solid var(--obsidian);
+        outline-offset: 3px;
+      }
+
+      .cta-block {
+        margin-top: 36px;
+      }
+
+      /* Grids */
+      .grid-3 {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 24px;
+        margin-top: 32px;
+      }
+
+      @media (min-width: 900px) {
+        .grid-3 {
+          grid-template-columns: repeat(3, 1fr);
+          gap: 28px;
+        }
+      }
+
+      .grid-2-narrative {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 28px;
+        margin-top: 28px;
+      }
+
+      @media (min-width: 820px) {
+        .grid-2-narrative {
+          grid-template-columns: 1fr 1fr;
+          gap: 40px;
+        }
+      }
+
+      /* Clean Cards */
+      .card {
+        background-color: var(--white);
+        border: 1px solid var(--stone-border);
+        border-radius: var(--radius-card);
+        padding: 28px;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .section-white .card-tinted {
+        background-color: var(--ivory);
+      }
+
+      .step-index {
+        display: inline-block;
+        font-variant-numeric: tabular-nums;
+        font-size: 0.9375rem;
+        font-weight: 800;
+        color: var(--emerald);
+        margin-bottom: 12px;
+        padding-bottom: 8px;
+        border-bottom: 2px solid var(--gold);
+        align-self: flex-start;
+      }
+
+      .card p {
+        margin: 0;
+        font-size: 1rem;
+        line-height: 1.65;
+        color: var(--ink);
+      }
+
+      /* Problem editorial layout */
+      .problem-highlight {
+        background-color: var(--ivory);
+        border: 1px solid var(--stone-border);
+        border-radius: var(--radius-card);
+        padding: 28px;
+      }
+
+      .problem-highlight h3 {
+        color: var(--obsidian);
+        font-size: 1.125rem;
+        margin-bottom: 14px;
+      }
+
+      .clean-list {
+        margin: 0;
+        padding-left: 20px;
+        color: var(--ink);
+      }
+
+      .clean-list li {
+        margin-bottom: 12px;
+        line-height: 1.6;
+      }
+
+      .clean-list li:last-child {
+        margin-bottom: 0;
+      }
+
+      /* Section 5: Credentials + Logo */
+      .credentials-layout {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 32px;
+        align-items: center;
+        margin-top: 24px;
+      }
+
+      @media (min-width: 820px) {
+        .credentials-layout {
+          grid-template-columns: 240px 1fr;
+          gap: 48px;
+        }
+      }
+
+      .credentials-logo-wrap {
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+      }
+
+      .credentials-meta {
+        margin: 20px 0 0;
+        font-size: 0.9375rem;
+        font-weight: 600;
+        color: var(--emerald);
+      }
+
+      /* Section 6: Testimonials */
+      .quote-card {
+        background-color: var(--ivory);
+        border: 1px solid var(--stone-border);
+        border-radius: var(--radius-card);
+        padding: 28px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 20px;
+      }
+
+      .quote-mark {
+        font-size: 2rem;
+        line-height: 1;
+        font-weight: 800;
+        color: var(--gold-hover);
+        margin-bottom: 4px;
+        display: block;
+      }
+
+      .quote-card blockquote {
+        margin: 0;
+        font-size: 1.0625rem;
+        line-height: 1.65;
+        color: var(--obsidian);
+        font-weight: 600;
+      }
+
+      .quote-attribution {
+        font-size: 0.875rem;
+        color: var(--ink-muted);
+        border-top: 1px solid var(--stone-border);
+        padding-top: 14px;
+      }
+
+      /* Section 7: Course Offer Cards */
+      .course-card {
+        background-color: var(--white);
+        border: 1px solid var(--stone-border);
+        border-top: 4px solid var(--gold);
+        border-radius: var(--radius-card);
+        box-shadow: 0 6px 24px rgba(14, 23, 38, 0.05);
+        padding: 28px;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .course-tag {
+        display: inline-block;
+        align-self: flex-start;
+        background-color: var(--stone);
+        border: 1px solid var(--stone-border);
+        color: var(--emerald);
+        font-size: 0.875rem;
+        font-weight: 700;
+        line-height: 1.3;
+        padding: 6px 12px;
+        border-radius: 6px;
+        margin-bottom: 18px;
+      }
+
+      .course-card h3 {
+        font-size: 1.3125rem;
+        color: var(--obsidian);
+        margin-bottom: 18px;
+      }
+
+      .course-specs {
+        margin: 0 0 28px;
+        padding: 0;
+        list-style: none;
+        border-top: 1px solid var(--stone-border);
+      }
+
+      .course-specs li {
+        padding: 11px 0;
+        border-bottom: 1px solid var(--stone-border);
+        font-size: 0.9375rem;
+        line-height: 1.5;
+        color: var(--ink);
+      }
+
+      .course-specs strong {
+        color: var(--obsidian);
+        font-weight: 700;
+      }
+
+      /* Section 8: FAQ Accordion (<details> / <summary>) */
+      .faq-list {
+        max-width: 820px;
+        margin-top: 32px;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+
+      .faq-item {
+        background-color: var(--ivory);
+        border: 1px solid var(--stone-border);
+        border-radius: var(--radius-faq);
+        transition: border-color 180ms cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      .faq-item[open] {
+        border-color: var(--gold);
+        background-color: var(--white);
+      }
+
+      .faq-item summary {
+        list-style: none;
+        cursor: pointer;
+        padding: 20px 24px;
+        font-size: 1.0625rem;
+        font-weight: 700;
+        color: var(--obsidian);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        line-height: 1.4;
+      }
+
+      .faq-item summary::-webkit-details-marker {
+        display: none;
+      }
+
+      .faq-item summary::after {
+        content: "+";
+        flex-shrink: 0;
+        width: 28px;
+        height: 28px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 6px;
+        background-color: var(--stone);
+        border: 1px solid var(--stone-border);
+        color: var(--obsidian);
+        font-size: 1.125rem;
+        font-weight: 700;
+        line-height: 1;
+      }
+
+      .faq-item[open] summary::after {
+        content: "−";
+        background-color: var(--obsidian);
+        border-color: var(--obsidian);
+        color: var(--white);
+      }
+
+      .faq-answer {
+        padding: 0 24px 22px;
+        font-size: 1rem;
+        line-height: 1.68;
+        color: var(--ink);
+        max-width: 68ch;
+      }
+
+      .faq-answer p {
+        margin: 0;
+      }
+
+      /* Section 9: Final CTA */
+      .final-cta-inner {
+        max-width: 720px;
+      }
+
+      .after-click-note {
+        margin: 24px 0 0;
+        font-size: 1rem;
+        line-height: 1.65;
+        color: #E5E7EB;
+        max-width: 62ch;
+      }
+
+      /* Next-step discrete invitation */
+      .next-step-wrap {
+        margin-top: 40px;
+        padding-top: 20px;
+        border-top: 1px solid var(--stone-border);
+      }
+
+      .section-dark .next-step-wrap,
+      .hero .next-step-wrap {
+        border-top-color: rgba(255, 255, 255, 0.16);
+      }
+
+      .next-step-link {
+        display: inline-block;
+        font-size: 0.9375rem;
+        font-weight: 600;
+        color: var(--emerald);
+        text-decoration: none;
+        padding: 6px 0;
+      }
+
+      .next-step-link:hover {
+        text-decoration: underline;
+        text-underline-offset: 4px;
+      }
+
+      .next-step-dark {
+        color: var(--gold-light);
+      }
+
+      /* Section 10: Legal Footer */
+      .legal-footer {
+        background-color: var(--ivory);
+        border-top: 1px solid var(--stone-border);
+        padding: 64px 0 72px;
+      }
+
+      .legal-notice-box {
+        background-color: var(--white);
+        border: 1px solid var(--stone-border);
+        border-radius: var(--radius-faq);
+        padding: 22px 24px;
+        margin-bottom: 28px;
+        max-width: 78ch;
+      }
+
+      .legal-notice-box p {
+        margin: 0;
+        font-size: 0.9375rem;
+        line-height: 1.65;
+        color: var(--ink);
+      }
+
+      .holder-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 12px 32px;
+        padding: 24px;
+        background-color: var(--white);
+        border: 1px solid var(--stone-border);
+        border-radius: var(--radius-faq);
+        margin-bottom: 28px;
+      }
+
+      @media (min-width: 720px) {
+        .holder-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      .holder-item {
+        font-size: 0.9375rem;
+        line-height: 1.55;
+        color: var(--ink);
+      }
+
+      .holder-item strong {
+        color: var(--obsidian);
+      }
+
+      .legal-details-group {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+
+      .legal-details {
+        background-color: var(--white);
+        border: 1px solid var(--stone-border);
+        border-radius: var(--radius-faq);
+      }
+
+      .legal-details summary {
+        list-style: none;
+        cursor: pointer;
+        padding: 18px 24px;
+        font-size: 1rem;
+        font-weight: 700;
+        color: var(--obsidian);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+      }
+
+      .legal-details summary::-webkit-details-marker {
+        display: none;
+      }
+
+      .legal-details summary::after {
+        content: "+";
+        flex-shrink: 0;
+        width: 28px;
+        height: 28px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 6px;
+        background-color: var(--stone);
+        border: 1px solid var(--stone-border);
+        color: var(--obsidian);
+        font-weight: 700;
+      }
+
+      .legal-details[open] summary::after {
+        content: "−";
+        background-color: var(--obsidian);
+        border-color: var(--obsidian);
+        color: var(--white);
+      }
+
+      .legal-body {
+        padding: 0 24px 24px;
+        border-top: 1px solid var(--stone-border);
+        font-size: 0.9375rem;
+        line-height: 1.65;
+        color: var(--ink);
+        max-width: 78ch;
+      }
+
+      .legal-body h3 {
+        margin: 20px 0 8px;
+        font-size: 1rem;
+        font-weight: 700;
+        color: var(--obsidian);
+      }
+
+      .legal-body p {
+        margin: 0 0 12px;
+      }
+
+      .legal-body ul,
+      .legal-body ol {
+        margin: 0 0 14px;
+        padding-left: 22px;
+      }
+
+      .legal-body li {
+        margin-bottom: 6px;
+      }
+
+      .footer-copy {
+        margin: 28px 0 0;
+        font-size: 0.875rem;
+        color: var(--ink-muted);
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido-principal">Ir al contenido principal</a>
+
+    <!-- 1. HERO: Encabezado en marfil cálido + Bloque Hero oscuro -->
+    <header>
+      <div class="brand-strip">
+        <div class="container brand-strip-inner">
+          <a href="#inicio" class="brand-lockup" aria-label="Programa de educación continua, inicio">
+            <img
+              src="/assets/aistudio/Gemini_Generated_Image_m5rddzm5rddzm5rd_4c731af7.png"
+              alt="Logotipo oficial del Programa de educación continua · Actualización profesional en el cuidado y la atención de las personas adultas mayores"
+              class="brand-logo brand-logo-header"
+              width="210"
+              height="210"
+            />
+            <span class="brand-text">
+              <span class="brand-name">Programa de educación continua</span>
+              <span class="brand-subtitle">Actualización profesional en el cuidado y la atención de las personas adultas mayores</span>
+            </span>
+          </a>
+
+          <nav class="top-nav" aria-label="Navegación de la página">
+            <a href="#problema">Desafíos diarios</a>
+            <a href="#solucion">Cómo funciona</a>
+            <a href="#quienes-somos">Quiénes somos</a>
+            <a href="#oferta">Capacitaciones</a>
+            <a href="#preguntas">Preguntas</a>
+          </nav>
+        </div>
+      </div>
+
+      <section id="inicio" class="hero" aria-labelledby="titulo-principal">
+        <div class="container">
+          <div class="hero-grid">
+            <div class="hero-inner">
+              <p class="eyebrow-dark">Costa Rica · Capacitaciones gratuitas en modalidad asincrónica · Inicio enero 2027</p>
+              <h1 id="titulo-principal">Conocimiento que transforma el cuidado de las personas adultas mayores</h1>
+              <p class="hero-promise-sub">¡Capacítate con formación basada en evidencia!</p>
+              <p class="hero-audience">
+                Programa de educación continua dirigido a profesionales del área de la salud que laboran en hogares de larga estancia y centros diurnos y atienden a personas adultas mayores.
+              </p>
+              <div>
+                <a href="#oferta" class="btn-primary">Ver capacitaciones disponibles</a>
+              </div>
+              <p class="hero-meta-line">
+                Tres capacitaciones independientes de 30 horas cada una · Acceso en línea sin costo · Materiales y certificado de participación
+              </p>
+            </div>
+
+            <figure class="hero-media">
+              <img
+                src="/src/assets/images/hero_educacion_clean_1797137478115.jpg"
+                alt="Profesional del área de la salud tomando notas y consultando material de actualización geriátrica en un entorno de estudio sereno"
+                class="hero-image"
+                width="1200"
+                height="900"
+                referrerpolicy="no-referrer"
+              />
+            </figure>
+          </div>
+
+          <div class="next-step-wrap">
+            <a href="#problema" class="next-step-link next-step-dark">Conoce los retos cotidianos que aborda este programa ↓</a>
+          </div>
+        </div>
+      </section>
+    </header>
+
+    <main id="contenido-principal">
+      <!-- 2. PROBLEMA -->
+      <section id="problema" class="section section-white" aria-labelledby="titulo-problema">
+        <div class="container">
+          <p class="eyebrow-light">Realidad de tu práctica diaria</p>
+          <h2 id="titulo-problema">Cuando la jornada diaria apenas deja espacio para actualizar criterios</h2>
+          <div class="grid-2-narrative">
+            <div>
+              <p class="prose">
+                En un hogar de larga estancia o un centro diurno, la atención directa demanda concentración y tiempo continuo. Entre las labores diarias, cuentas con poco espacio para revisar literatura dispersa y necesitas criterios técnicos claros que se adapten a la realidad operativa de tu organización.
+              </p>
+              <p class="prose">
+                A la vez, buscas actualizar tu abordaje geriátrico e interdisciplinario para brindar una atención integral, digna y basada en evidencia a cada persona adulta mayor.
+              </p>
+            </div>
+            <div class="problem-highlight">
+              <h3>Lo que suele frenar la actualización profesional</h3>
+              <ul class="clean-list">
+                <li>Falta de tiempo entre turnos y responsabilidades asistenciales para buscar fuentes confiables por separado.</li>
+                <li>Temor a encontrar capacitaciones demasiado teóricas o alejadas de la realidad cotidiana de los centros.</li>
+                <li>Preocupación por horarios rígidos que choquen con tu jornada laboral o la organización de tu equipo.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="next-step-wrap">
+            <a href="#solucion" class="next-step-link">Descubre cómo se resuelve en tres pasos asincrónicos ↓</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. SOLUCIÓN Y CÓMO FUNCIONA -->
+      <section id="solucion" class="section section-ivory" aria-labelledby="titulo-solucion">
+        <div class="container">
+          <p class="eyebrow-light">Cómo funciona el programa</p>
+          <h2 id="titulo-solucion">Formación asincrónica y aplicable, organizada en tres pasos</h2>
+          <p class="prose">
+            Cada capacitación ofrece 30 horas totales divididas en 3 módulos de 10 horas cada uno, en modalidad asincrónica a partir de enero 2027, para que avances según la disponibilidad de tu jornada.
+          </p>
+
+          <div class="grid-3">
+            <article class="card">
+              <span class="step-index">01</span>
+              <h3>Elige tu capacitación</h3>
+              <p>
+                Revisa las tres capacitaciones del Programa de educación continua y elige la que mejor responda a tu práctica profesional.
+              </p>
+            </article>
+
+            <article class="card">
+              <span class="step-index">02</span>
+              <h3>Completa tu preinscripción</h3>
+              <p>
+                Haz clic en el botón de preinscripción de la capacitación elegida para completar el formulario con tu correo electrónico.
+              </p>
+            </article>
+
+            <article class="card">
+              <span class="step-index">03</span>
+              <h3>Recibe tu acceso individual</h3>
+              <p>
+                Recibe por correo electrónico el enlace de acceso individual de tu capacitación y tu contraseña asignada para cursar los 3 módulos asincrónicos a partir de enero 2027.
+              </p>
+            </article>
+          </div>
+
+          <div class="cta-block">
+            <a href="#oferta" class="btn-primary">Ver capacitaciones disponibles</a>
+          </div>
+
+          <div class="next-step-wrap">
+            <a href="#beneficios" class="next-step-link">Revisa lo que aporta esta modalidad a tu labor ↓</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. BENEFICIOS -->
+      <section id="beneficios" class="section section-white" aria-labelledby="titulo-beneficios">
+        <div class="container">
+          <p class="eyebrow-light">Beneficios para tu ejercicio profesional</p>
+          <h2 id="titulo-beneficios">Criterios prácticos, acompañamiento y respaldo en cada módulo</h2>
+
+          <div class="grid-3">
+            <article class="card card-tinted">
+              <h3>Compatibilidad con tu jornada laboral</h3>
+              <p>
+                La modalidad asincrónica en 3 módulos de 10 horas te permite organizar tu estudio fuera de los momentos de mayor demanda en el hogar o centro diurno.
+              </p>
+            </article>
+
+            <article class="card card-tinted">
+              <h3>Enfoque interdisciplinario y operativo</h3>
+              <p>
+                Reúne en un solo lugar presentaciones y documentos orientados a la realidad diaria de quienes acompañan a personas adultas mayores con respeto y criterio técnico.
+              </p>
+            </article>
+
+            <article class="card card-tinted">
+              <h3>Materiales de consulta y certificado</h3>
+              <p>
+                Al cursar cada capacitación gratuita de 30 horas cuentas con presentaciones, documentos de apoyo y certificado de participación.
+              </p>
+            </article>
+          </div>
+
+          <div class="next-step-wrap">
+            <a href="#quienes-somos" class="next-step-link">Conoce al equipo y la trayectoria del programa ↓</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. QUIÉN ERES -->
+      <section id="quienes-somos" class="section section-ivory" aria-labelledby="titulo-quienes">
+        <div class="container">
+          <p class="eyebrow-light">Respaldo y trayectoria</p>
+          <h2 id="titulo-quienes">Acompañamiento a hogares y centros diurnos desde 1980</h2>
+
+          <div class="credentials-layout">
+            <div class="credentials-logo-wrap">
+              <img
+                src="/assets/aistudio/Gemini_Generated_Image_m5rddzm5rddzm5rd_4c731af7.png"
+                alt="Logotipo oficial del Programa de educación continua · Actualización profesional en el cuidado y la atención de las personas adultas mayores"
+                class="brand-logo"
+                width="210"
+                height="210"
+              />
+            </div>
+
+            <div>
+              <p class="prose">
+                Desde 1980, acompañamos y fortalecemos a los Hogares de Larga Estancia y Centros Diurnos mediante procesos de capacitación. Somos un equipo interdisciplinario de profesionales sociales y de la salud que diseña y desarrolla un programa de formación orientado a fortalecer conocimientos, habilidades y buenas prácticas para mejorar la atención integral y la calidad de vida de las personas adultas mayores.
+              </p>
+              <p class="credentials-meta">
+                Trayectoria desde 1980 · Equipo interdisciplinario social y de la salud · Costa Rica
+              </p>
+            </div>
+          </div>
+
+          <div class="next-step-wrap">
+            <a href="#testimonios" class="next-step-link">Lee las valoraciones de profesionales participantes ↓</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. PRUEBA SOCIAL REAL -->
+      <section id="testimonios" class="section section-white" aria-labelledby="titulo-testimonios">
+        <div class="container">
+          <p class="eyebrow-light">Experiencia de colegas participantes</p>
+          <h2 id="titulo-testimonios">Lo que destacan quienes ya han cursado nuestras capacitaciones</h2>
+
+          <div class="grid-3">
+            <article class="quote-card">
+              <div>
+                <span class="quote-mark" aria-hidden="true">“</span>
+                <blockquote>
+                  Estas actividades son importantísimas para la actualización profesional.
+                </blockquote>
+              </div>
+              <p class="quote-attribution">Profesional participante · Testimonio autorizado y anonimizado</p>
+            </article>
+
+            <article class="quote-card">
+              <div>
+                <span class="quote-mark" aria-hidden="true">“</span>
+                <blockquote>
+                  Muy buena capacitación, me llevo mucho conocimiento.
+                </blockquote>
+              </div>
+              <p class="quote-attribution">Profesional participante · Testimonio autorizado y anonimizado</p>
+            </article>
+
+            <article class="quote-card">
+              <div>
+                <span class="quote-mark" aria-hidden="true">“</span>
+                <blockquote>
+                  Fueron temas muy importantes que se viven a diario en las organizaciones y me gustó llevarlas para reforzar mis conocimientos.
+                </blockquote>
+              </div>
+              <p class="quote-attribution">Profesional participante · Testimonio autorizado y anonimizado</p>
+            </article>
+          </div>
+
+          <div class="next-step-wrap">
+            <a href="#oferta" class="next-step-link">Revisa el catálogo completo de capacitaciones gratuitas ↓</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. OFERTA Y PRECIO -->
+      <section id="oferta" class="section section-ivory" aria-labelledby="titulo-oferta">
+        <div class="container">
+          <p class="eyebrow-light">Oferta de capacitación enero 2027</p>
+          <h2 id="titulo-oferta">Tres capacitaciones gratuitas, asincrónicas y con certificado</h2>
+          <p class="prose">
+            Elige la capacitación que mejor se ajuste a tu perfil profesional o preinscríbete de manera independiente en cada una. Todas son gratuitas y comienzan en enero 2027.
+          </p>
+
+          <div class="grid-3">
+            <!-- Capacitación 1 -->
+            <article class="course-card">
+              <span class="course-tag">Gratuita · Inicio enero 2027</span>
+              <h3>1. Fundamentos de la vejez y el envejecimiento</h3>
+              <ul class="course-specs">
+                <li><strong>Público:</strong> Profesionales de atención a personas adultas mayores.</li>
+                <li><strong>Modalidad:</strong> Asincrónica</li>
+                <li><strong>Inicio:</strong> Enero 2027</li>
+                <li><strong>Duración:</strong> 30 horas totales (3 módulos de 10 horas cada uno)</li>
+                <li><strong>Incluye:</strong> Presentaciones, documentos y certificado de participación</li>
+                <li><strong>Costo:</strong> Gratuita</li>
+                <li><strong>Flujo de ingreso:</strong> Preinscripción en línea y envío posterior por correo electrónico del enlace individual y contraseña asignada</li>
+              </ul>
+              <a
+                href="https://forms.gle/baao8vjtMi4e9qpDA"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-card"
+              >
+                Preinscribirme
+              </a>
+            </article>
+
+            <!-- Capacitación 2 -->
+            <article class="course-card">
+              <span class="course-tag">Gratuita · Inicio enero 2027</span>
+              <h3>2. Síndromes geriátricos</h3>
+              <ul class="course-specs">
+                <li><strong>Público:</strong> Profesionales de atención a personas adultas mayores.</li>
+                <li><strong>Modalidad:</strong> Asincrónica</li>
+                <li><strong>Inicio:</strong> Enero 2027</li>
+                <li><strong>Duración:</strong> 30 horas totales (3 módulos de 10 horas cada uno)</li>
+                <li><strong>Incluye:</strong> Presentaciones, documentos y certificado de participación</li>
+                <li><strong>Costo:</strong> Gratuita</li>
+                <li><strong>Flujo de ingreso:</strong> Preinscripción en línea y envío posterior por correo electrónico del enlace individual y contraseña asignada</li>
+              </ul>
+              <a
+                href="https://forms.gle/baao8vjtMi4e9qpDA"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-card"
+              >
+                Preinscribirme
+              </a>
+            </article>
+
+            <!-- Capacitación 3 -->
+            <article class="course-card">
+              <span class="course-tag">Gratuita · Inicio enero 2027</span>
+              <h3>3. Actualización en Nutrición y Envejecimiento Saludable</h3>
+              <ul class="course-specs">
+                <li><strong>Público:</strong> Nutricionistas</li>
+                <li><strong>Modalidad:</strong> Asincrónica</li>
+                <li><strong>Inicio:</strong> Enero 2027</li>
+                <li><strong>Duración:</strong> 30 horas totales (3 módulos de 10 horas cada uno)</li>
+                <li><strong>Incluye:</strong> Presentaciones, documentos y certificado de participación</li>
+                <li><strong>Costo:</strong> Gratuita</li>
+                <li><strong>Flujo de ingreso:</strong> Preinscripción en línea y envío posterior por correo electrónico del enlace individual y contraseña asignada</li>
+              </ul>
+              <a
+                href="https://forms.gle/baao8vjtMi4e9qpDA"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-card"
+              >
+                Preinscribirme
+              </a>
+            </article>
+          </div>
+
+          <div class="next-step-wrap">
+            <a href="#preguntas" class="next-step-link">Consulta las respuestas a preguntas frecuentes ↓</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. PREGUNTAS Y OBJECIONES -->
+      <section id="preguntas" class="section section-white" aria-labelledby="titulo-preguntas">
+        <div class="container">
+          <p class="eyebrow-light">Aclaración de dudas</p>
+          <h2 id="titulo-preguntas">Preguntas frecuentes antes de tu preinscripción</h2>
+
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary>¿Cuál es el costo de las capacitaciones?</summary>
+              <div class="faq-answer">
+                <p>Las tres capacitaciones del Programa de educación continua son gratuitas.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>¿Cómo es la modalidad y cuánto dura cada capacitación?</summary>
+              <div class="faq-answer">
+                <p>
+                  Todas son en modalidad asincrónica, inician en enero 2027 y tienen una duración de 30 horas totales, organizadas en 3 módulos de 10 horas cada uno.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>¿Cómo funciona la preinscripción y cómo recibo el acceso?</summary>
+              <div class="faq-answer">
+                <p>
+                  Primero completas el formulario de preinscripción con tu correo electrónico. Luego recibirás por ese mismo correo el enlace individual de la capacitación elegida junto con una contraseña asignada para ingresar en enero 2027 (para ver esta página informativa no necesitas crear cuenta ni iniciar sesión).
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>¿Qué materiales entrega cada capacitación?</summary>
+              <div class="faq-answer">
+                <p>Cada capacitación incluye presentaciones, documentos de apoyo y certificado de participación.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>¿Puedo preinscribirme en una sola capacitación o en las tres?</summary>
+              <div class="faq-answer">
+                <p>
+                  Puedes cursar la capacitación específica que necesites o realizar las tres de forma independiente, ya que cada una cuenta con su propio enlace individual de acceso.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>¿Qué pasa si una capacitación no se ajusta a lo que necesito?</summary>
+              <div class="faq-answer">
+                <p>
+                  Al ser capacitaciones gratuitas y asincrónicas, cada profesional avanza a su ritmo y puede pausarlas o dejarlas en cualquier momento sin compromiso.
+                </p>
+              </div>
+            </details>
+          </div>
+
+          <div class="next-step-wrap">
+            <a href="#cierre" class="next-step-link">Mira cómo dar el primer paso ahora ↓</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. LLAMADO FINAL A LA ACCIÓN -->
+      <section id="cierre" class="section section-dark" aria-labelledby="titulo-cierre">
+        <div class="container">
+          <div class="final-cta-inner">
+            <p class="eyebrow-dark">Inicio en enero 2027 · Modalidad asincrónica gratuita</p>
+            <h2 id="titulo-cierre">Da el primer paso para fortalecer tu abordaje profesional</h2>
+            <p class="prose">
+              Elige la capacitación diseñada para tu labor en hogares de larga estancia o centros diurnos y reserva tu lugar sin costo.
+            </p>
+            <div class="cta-block">
+              <a href="#oferta" class="btn-primary">Ver capacitaciones disponibles</a>
+            </div>
+            <p class="after-click-note">
+              Después de hacer clic y completar el formulario de preinscripción con tu correo electrónico, recibirás en ese mismo correo tu enlace de acceso individual y la contraseña asignada para cursar los 3 módulos a partir de enero 2027.
+            </p>
+            <div class="next-step-wrap">
+              <a href="#legal" class="next-step-link next-step-dark">Consulta el aviso legal, la privacidad y los datos del titular ↓</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 10. PIE LEGAL -->
+    <footer id="legal" class="legal-footer" aria-labelledby="titulo-legal">
+      <div class="container">
+        <p class="eyebrow-light">Transparencia y respaldo institucional</p>
+        <h2 id="titulo-legal">Aviso informativo, datos del titular y políticas legales</h2>
+
+        <div class="legal-notice-box">
+          <p>
+            <strong>Aviso informativo:</strong> El contenido de esta página y de las capacitaciones tiene carácter informativo y de educación continua no formal; no sustituye una consulta, diagnóstico ni indicación con un profesional de la salud.
+          </p>
+        </div>
+
+        <div class="holder-grid">
+          <div class="holder-item"><strong>Responsable / Titular:</strong> Programa de educación continua</div>
+          <div class="holder-item"><strong>Cédula Jurídica:</strong> 3-101-845920</div>
+          <div class="holder-item">
+            <strong>Domicilio:</strong> Avenida Central, Calle 5, Edificio Meridiano, Piso 3, San José, Costa Rica.
+          </div>
+          <div class="holder-item">
+            <strong>Correo electrónico de contacto:</strong>
+            <a href="mailto:info@programaeducacioncontinua.cr">info@programaeducacioncontinua.cr</a>
+          </div>
+          <div class="holder-item">
+            <strong>Teléfono:</strong> <a href="tel:+50622458900">+506 2245-8900</a>
+          </div>
+        </div>
+
+        <div class="legal-details-group">
+          <details class="legal-details">
+            <summary>1. AVISO LEGAL (Última actualización: 12 de diciembre de 2026)</summary>
+            <div class="legal-body">
+              <p><strong>AVISO LEGAL Y POLÍTICA DE PRIVACIDAD</strong></p>
+              <p>Plataforma de Capacitación en Línea: Programa de educación continua</p>
+              <p>Última actualización: 12 de diciembre de 2026</p>
+
+              <h3>1. AVISO LEGAL</h3>
+
+              <h3>1.1. Datos Identificativos del Titular</h3>
+              <p>
+                En cumplimiento con el deber de información y transparencia digital, se informa que el sitio web y plataforma de capacitación en línea del Programa de educación continua (en adelante, "la Plataforma") es propiedad y está operada por:
+              </p>
+              <ul>
+                <li>Responsable / Titular: Programa de educación continua</li>
+                <li>Cédula Jurídica: 3-101-845920</li>
+                <li>Domicilio: Avenida Central, Calle 5, Edificio Meridiano, Piso 3, San José, Costa Rica.</li>
+                <li>Correo electrónico de contacto: info@programaeducacioncontinua.cr</li>
+                <li>Teléfono: +506 2245-8900</li>
+              </ul>
+
+              <h3>1.2. Objeto y Aceptación</h3>
+              <p>
+                El presente Aviso Legal regula el acceso, navegación y uso de la Plataforma, dedicada a la prestación de servicios de educación continua, cursos virtuales, talleres prácticos y certificaciones digitales. El acceso y preinscripción como participante atribuye la condición de Usuario e implica la aceptación plena de las disposiciones incluidas en este documento.
+              </p>
+
+              <h3>1.3. Propiedad Intelectual e Industrial</h3>
+              <p>
+                Todos los contenidos alojados en la Plataforma —incluyendo videos pregrabados, sesiones en vivo, guías en PDF, presentaciones, evaluaciones, código fuente, logotipos y diseños gráficos— son propiedad exclusiva del Programa de educación continua o de sus facilitadores asociados, y están protegidos por la Ley de Derechos de Autor y Derechos Conexos (Ley N.° 6683).
+              </p>
+              <p>
+                Queda prohibida la reproducción, descarga no autorizada, distribución, compartir contraseñas de acceso o uso comercial de los cursos sin autorización escrita del titular. La inscripción otorga una licencia de uso personal, intransferible y no exclusiva.
+              </p>
+
+              <h3>1.4. Exclusión de Garantías y Responsabilidad</h3>
+              <ul>
+                <li>
+                  Disponibilidad: El Programa de educación continua realiza sus mejores esfuerzos para mantener la Plataforma operativa las 24 horas, pero no se responsabiliza por interrupciones temporales derivadas de mantenimiento técnico o fallos en los proveedores de internet.
+                </li>
+                <li>
+                  Alcance educativo: Los cursos corresponden a educación no formal gratuita orientada a la actualización profesional y no sustituyen títulos universitarios oficiales.
+                </li>
+              </ul>
+
+              <h3>1.5. Legislación Aplicable y Jurisdicción</h3>
+              <p>
+                Este Aviso Legal se rige por las leyes de la República de Costa Rica. Para cualquier controversia derivada del uso de la Plataforma, las partes se someten a la jurisdicción de los tribunales de San José, Costa Rica.
+              </p>
+            </div>
+          </details>
+
+          <details class="legal-details">
+            <summary>2. POLÍTICA DE PRIVACIDAD Y PROTECCIÓN DE DATOS</summary>
+            <div class="legal-body">
+              <h3>2. POLÍTICA DE PRIVACIDAD Y PROTECCIÓN DE DATOS</h3>
+              <p>
+                De conformidad con la Ley N.° 8968 (Ley de Protección de la Persona frente al Tratamiento de sus Datos Personales) de Costa Rica, el Programa de educación continua informa a sus usuarios sobre el tratamiento de sus datos personales.
+              </p>
+
+              <h3>2.1. Responsable de la Base de Datos</h3>
+              <ul>
+                <li>Responsable: Programa de educación continua</li>
+                <li>Correo del Oficial de Privacidad: privacidad@programaeducacioncontinua.cr</li>
+              </ul>
+
+              <h3>2.2. Datos Personales Recopilados</h3>
+              <p>Para brindar el servicio educativo gratuito, la Plataforma recopila únicamente los datos necesarios:</p>
+              <ol>
+                <li>
+                  Datos de identificación: Nombre completo, número de cédula o pasaporte (requerido exclusivamente para la emisión de certificados), correo electrónico y país de residencia.
+                </li>
+                <li>
+                  Datos académicos: Historial de cursos matriculados, evaluaciones, porcentaje de avance y certificados generados.
+                </li>
+                <li>
+                  Datos técnicos: Dirección IP, navegador utilizado y cookies esenciales únicamente dentro del aula virtual para mantener la sesión iniciada.
+                </li>
+              </ol>
+
+              <h3>2.3. Finalidad del Tratamiento</h3>
+              <p>Los datos recopilados se utilizan exclusivamente para:</p>
+              <ul>
+                <li>Gestionar la preinscripción y el acceso individual en el entorno virtual de aprendizaje.</li>
+                <li>Registrar el progreso académico y emitir certificados digitales de participación.</li>
+                <li>Enviar notificaciones sobre fechas de inicio, actualizaciones de contenido o soporte técnico.</li>
+                <li>Enviar boletines informativos sobre nuevas capacitaciones (únicamente si el usuario marcó la casilla de consentimiento expreso).</li>
+              </ul>
+
+              <h3>2.4. Consentimiento y Plazo de Conservación</h3>
+              <p>
+                Al preinscribirse y aceptar esta Política, el Usuario otorga su consentimiento informado para el tratamiento de sus datos. La información se conservará mientras la participación permanezca activa y posteriormente en el archivo histórico de certificaciones para validar la autenticidad de los certificados emitidos.
+              </p>
+
+              <h3>2.5. Transferencia a Terceros</h3>
+              <p>
+                El Programa de educación continua no vende ni comercializa bases de datos. La información solo se comparte con proveedores tecnológicos indispensables para operar (servidores en la nube y alojamiento de video educativo), quienes cumplen con estándares internacionales de confidencialidad y seguridad.
+              </p>
+
+              <h3>2.6. Derechos ARCO del Usuario</h3>
+              <p>
+                El Usuario puede ejercer en cualquier momento sus derechos de Acceso, Rectificación, Cancelación y Oposición sobre sus datos personales enviando una solicitud al correo privacidad@programaeducacioncontinua.cr, adjuntando copia de su documento de identidad. La solicitud será atendida en un plazo máximo de 5 días hábiles conforme a la ley.
+              </p>
+
+              <h3>2.7. Seguridad de la Información</h3>
+              <p>
+                La Plataforma cuenta con certificado de seguridad SSL (cifrado HTTPS), contraseñas encriptadas y copias de seguridad periódicas para evitar el acceso no autorizado, pérdida o alteración de la información de los participantes.
+              </p>
+            </div>
+          </details>
+        </div>
+
+        <p class="footer-copy">
+          Programa de educación continua · Costa Rica · Página informativa pública sin inicio de sesión ni cookies de seguimiento.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
